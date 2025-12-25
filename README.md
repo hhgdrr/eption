@@ -1,0 +1,336 @@
+# eption
+Exception EOleSysError In Module
+1
+
+I'm getting error when i call AddExceptionToFirewall in my Console Application
+
+Exception EOleSysError In Module at CoInitialize has not been called
+
+how to fix it why I'm getting this error even using ComObj ,ActiveX in uses clause?
+
+Procedure AddExceptionToFirewall(Const Caption, Executable: String);
+      const
+       NET_FW_PROFILE2_DOMAIN  = 1;
+       NET_FW_PROFILE2_PRIVATE = 2;
+       NET_FW_PROFILE2_PUBLIC  = 4;
+       NET_FW_IP_PROTOCOL_TCP = 6;
+       NET_FW_ACTION_ALLOW    = 1;
+      var
+      fwPolicy2      : OleVariant;
+      RulesObject    : OleVariant;
+      Profile        : Integer;
+      NewRule        : OleVariant;
+      begin
+      Profile             := NET_FW_PROFILE2_PRIVATE OR NET_FW_PROFILE2_PUBLIC;
+      fwPolicy2           := CreateOleObject('HNetCfg.FwPolicy2');
+      RulesObject         := fwPolicy2.Rules;
+      NewRule             := CreateOleObject('HNetCfg.FWRule');
+      NewRule.Name        := Caption;
+      NewRule.Description := Caption;
+      NewRule.Applicationname := Executable;
+      NewRule.Protocol := NET_FW_IP_PROTOCOL_TCP;
+      NewRule.Enabled := TRUE;
+      NewRule.Profiles := Profile;
+      NewRule.Action := NET_FW_ACTION_ALLOW;
+      RulesObject.Add(NewRule);
+     end;
+     https://vk.com/topic-234834797_55661040
+https://vk.com/topic-234834797_55661037
+https://vk.com/topic-234834797_55661032
+https://vk.com/topic-234834797_55661013
+https://vk.com/topic-234834797_55660981
+https://vk.com/topic-234834797_55660975
+https://vk.com/topic-234834797_55660969
+https://vk.com/topic-234834797_55660962
+https://vk.com/topic-234834797_55660953
+https://vk.com/topic-234834797_55660943
+https://vk.com/topic-234834797_55660933
+https://vk.com/topic-234834797_55660914
+https://vk.com/topic-234834797_55660818
+https://vk.com/topic-234834797_55660807
+https://vk.com/topic-234834797_55660794
+https://vk.com/topic-234834797_55660784
+https://vk.com/topic-234834797_55660768
+https://vk.com/topic-234834797_55660647
+https://vk.com/topic-234834797_55660630
+https://vk.com/topic-234834797_55660617
+https://vk.com/topic-234834797_55660604
+https://vk.com/topic-234834797_55660487
+https://vk.com/topic-234834797_55659236
+https://vk.com/topic-234834797_55659171
+https://vk.com/topic-234834797_55659160
+https://vk.com/topic-234834797_55659005
+https://vk.com/topic-234834797_55658813
+https://vk.com/topic-234834797_55658805
+https://vk.com/topic-234834797_55658650
+https://vk.com/topic-234834797_55658555
+https://vk.com/topic-234834797_55658542
+https://vk.com/topic-234834797_55658537
+https://vk.com/topic-234834797_55658526
+https://vk.com/topic-234834797_55658519
+https://vk.com/topic-234834797_55658509
+https://vk.com/topic-234834797_55658494
+https://vk.com/topic-234834797_55658480
+https://vk.com/topic-234834797_55658469
+https://vk.com/topic-234834797_55658460
+https://vk.com/topic-234834797_55658448
+https://vk.com/topic-234834797_55658434
+https://vk.com/topic-234834797_55658421
+https://vk.com/topic-234834797_55658339
+https://vk.com/topic-234834797_55658330
+https://vk.com/topic-234834797_55658323
+https://vk.com/topic-234834797_55658317
+https://vk.com/topic-234834797_55658308
+https://vk.com/topic-234834797_55658302
+https://vk.com/topic-234834797_55658290
+https://vk.com/topic-234834797_55658282
+https://vk.com/topic-234834797_55658274
+https://vk.com/topic-234834797_55658268
+https://vk.com/topic-234834797_55658256
+https://vk.com/topic-234834797_55658249
+https://vk.com/topic-234834797_55658236
+https://vk.com/topic-234834797_55658230
+https://vk.com/topic-234834797_55658216
+https://vk.com/topic-234834797_55658205
+https://vk.com/topic-234834797_55658194
+https://vk.com/topic-234834797_55658187
+https://vk.com/topic-234834797_55658175
+https://vk.com/topic-234834797_55658170
+https://vk.com/topic-234834797_55658157
+https://vk.com/topic-234834797_55658147
+https://vk.com/topic-234834797_55658121
+https://vk.com/topic-234834797_55658047
+https://vk.com/topic-234834797_55658035
+https://vk.com/topic-234834797_55658030
+https://vk.com/topic-234834797_55658018
+https://vk.com/topic-234834797_55658008
+https://vk.com/topic-234834797_55657960
+https://vk.com/topic-234834797_55657953
+https://vk.com/topic-234834797_55657939
+https://vk.com/topic-234834797_55657929
+https://vk.com/topic-234834797_55657919
+https://vk.com/topic-234834797_55657899
+https://vk.com/topic-234834797_55657809
+https://vk.com/topic-234834797_55657713
+https://vk.com/topic-234834797_55657700
+https://vk.com/topic-234834797_55657673
+https://vk.com/topic-234834797_55657632
+https://vk.com/topic-234834797_55657620
+https://vk.com/topic-234834797_55657611
+https://vk.com/topic-234834797_55657598
+https://vk.com/topic-234834797_55657592
+https://vk.com/topic-234834797_55657459
+https://vk.com/topic-234834797_55657323
+https://vk.com/topic-234834797_55657285
+https://vk.com/topic-234834797_55657255
+https://vk.com/topic-234834797_55657113
+https://vk.com/topic-234834797_55657106
+https://vk.com/topic-234834797_55657094
+https://vk.com/topic-234834797_55657088
+https://vk.com/topic-234834797_55657077
+https://vk.com/topic-234834797_55657066
+https://vk.com/topic-234834797_55657054
+https://vk.com/topic-234834797_55657018
+https://vk.com/topic-234834797_55656950
+https://vk.com/topic-234834797_55656945
+https://vk.com/topic-234834797_55656932
+https://vk.com/topic-234834797_55656926
+https://vk.com/topic-234834797_55656913
+https://vk.com/topic-234834797_55656902
+https://vk.com/topic-234834797_55656839
+https://vk.com/topic-234834797_55656808
+https://vk.com/topic-234834797_55656798
+https://vk.com/topic-234834797_55656781
+https://vk.com/topic-234834797_55656770
+https://vk.com/topic-234834797_55656755
+https://vk.com/topic-234834797_55656745
+https://vk.com/topic-234834797_55656734
+https://vk.com/topic-234834797_55656721
+https://vk.com/topic-234834797_55656711
+https://vk.com/topic-234834797_55656699
+https://vk.com/topic-234834797_55656623
+https://vk.com/topic-234834797_55656610
+https://vk.com/topic-234834797_55656534
+https://vk.com/topic-234834797_55656436
+https://vk.com/topic-234834797_55656349
+https://vk.com/topic-234834797_55652803
+https://vk.com/topic-234834797_55652788
+https://vk.com/topic-234834797_55652775
+https://vk.com/topic-234834797_55652768
+https://vk.com/topic-234834797_55652763
+https://vk.com/topic-234834797_55652753
+https://vk.com/topic-234834797_55652750
+https://vk.com/topic-234834797_55652741
+https://vk.com/topic-234834797_55652738
+https://vk.com/topic-234834797_55652735
+https://vk.com/topic-234834797_55652726
+https://vk.com/topic-234834797_55652719
+https://vk.com/topic-234834797_55652716
+https://vk.com/topic-234834797_55652704
+https://vk.com/topic-234834797_55652694
+https://vk.com/topic-234834797_55652690
+https://vk.com/topic-234834797_55652680
+https://vk.com/topic-234834797_55652674
+https://vk.com/topic-234834797_55652669
+https://vk.com/topic-234834797_55652658
+https://vk.com/topic-234834797_55652651
+https://vk.com/topic-234834797_55652642
+https://vk.com/topic-234834797_55652631
+https://vk.com/topic-234834797_55652623
+https://vk.com/topic-234834797_55652622
+https://vk.com/topic-234834797_55652617
+https://vk.com/topic-234834797_55652607
+https://vk.com/topic-234834797_55652603
+https://vk.com/topic-234834797_55652583
+https://vk.com/topic-234834797_55652579
+https://vk.com/topic-234834797_55652570
+https://vk.com/topic-234834797_55652552
+https://vk.com/topic-234834797_55652537
+https://vk.com/topic-234834797_55652525
+https://vk.com/topic-234834797_55652511
+https://vk.com/topic-234834797_55652494
+https://vk.com/topic-234834797_55652482
+https://vk.com/topic-234834797_55652464
+https://vk.com/topic-234834797_55651786
+https://vk.com/topic-234834797_55651744
+https://vk.com/topic-234834797_55651732
+https://vk.com/topic-234834797_55651729
+https://vk.com/topic-234834797_55651726
+https://vk.com/topic-234834797_55651722
+https://vk.com/topic-234834797_55651714
+https://vk.com/topic-234834797_55651713
+https://vk.com/topic-234834797_55651552
+https://vk.com/topic-234834797_55651534
+https://vk.com/topic-234834797_55651487
+https://vk.com/topic-234834797_55651469
+https://vk.com/topic-234834797_55651438
+https://vk.com/topic-234834797_55651423
+https://vk.com/topic-234834797_55651241
+https://vk.com/topic-234834797_55651214
+https://vk.com/topic-234834797_55651191
+https://vk.com/topic-234834797_55651062
+https://vk.com/topic-234834797_55651020
+https://vk.com/topic-234847592_55007601
+https://vk.com/topic-234847592_55007597
+https://vk.com/topic-234847592_55007588
+https://vk.com/topic-234847592_55007581
+https://vk.com/topic-234847592_55007569
+https://vk.com/topic-234847592_55007558
+https://vk.com/topic-234847592_55007540
+https://vk.com/topic-234847592_55007526
+https://vk.com/topic-234847592_55007512
+https://vk.com/topic-234847592_55007507
+https://vk.com/topic-234847592_55007461
+https://vk.com/topic-234847592_55007450
+https://vk.com/topic-234847592_55007438
+https://vk.com/topic-234847592_55007434
+https://vk.com/topic-234847592_55007424
+https://vk.com/topic-234847592_55007418
+https://vk.com/topic-234847592_55007408
+https://vk.com/topic-234847592_55007397
+https://vk.com/topic-234847592_55007380
+https://vk.com/topic-234847592_55007363
+https://vk.com/topic-234847592_55007347
+https://vk.com/topic-234847592_55007331
+https://vk.com/topic-234847592_55007316
+https://vk.com/topic-234847592_55007309
+https://vk.com/topic-234847592_55007304
+https://vk.com/topic-234847592_55007296
+https://vk.com/topic-234847592_55007289
+https://vk.com/topic-234847592_55007285
+https://vk.com/topic-234847592_55007276
+https://vk.com/topic-234847592_55007271
+https://vk.com/topic-234847592_55007260
+https://vk.com/topic-234847592_55007252
+https://vk.com/topic-234847592_55007246
+https://vk.com/topic-234847592_55007239
+https://vk.com/topic-234847592_55007226
+https://vk.com/topic-234847592_55007218
+https://vk.com/topic-234847592_55007206
+https://vk.com/topic-234847592_55007196
+https://vk.com/topic-234847592_55007180
+https://vk.com/topic-234847592_55007172
+https://vk.com/topic-234847592_55007151
+https://vk.com/topic-234847592_55007139
+https://vk.com/topic-234847592_55007124
+https://vk.com/topic-234847592_55007118
+https://vk.com/topic-234847592_55007107
+https://vk.com/topic-234847592_55007068
+https://vk.com/topic-234847592_55007057
+https://vk.com/topic-234847592_55007049
+https://vk.com/topic-234847592_55007041
+https://vk.com/topic-234847592_55007032
+https://vk.com/topic-234847592_55007026
+https://vk.com/topic-234847592_55007014
+https://vk.com/topic-234847592_55007007
+https://vk.com/topic-234847592_55006996
+https://vk.com/topic-234847592_55006984
+https://vk.com/topic-234847592_55006976
+https://vk.com/topic-234847592_55006968
+https://vk.com/topic-234847592_55006951
+https://vk.com/topic-234847592_55006935
+https://vk.com/topic-234847592_55006917
+https://vk.com/topic-234847592_55006898
+https://vk.com/topic-234847592_55006885
+https://vk.com/topic-234847592_55006871
+https://vk.com/topic-234847592_55006857
+https://vk.com/topic-234847592_55006849
+https://vk.com/topic-234847592_55006836
+https://vk.com/topic-234847592_55006824
+https://vk.com/topic-234847592_55006809
+https://vk.com/topic-234847592_55006799
+https://vk.com/topic-234847592_55006783
+https://vk.com/topic-234847592_55006771
+https://vk.com/topic-234847592_55006761
+https://vk.com/topic-234847592_55006754
+https://vk.com/topic-234847592_55006745
+https://vk.com/topic-234847592_55006739
+https://vk.com/topic-234847592_55006727
+https://vk.com/topic-234847592_55006717
+https://vk.com/topic-234847592_55006706
+https://vk.com/topic-234847592_55006698
+https://vk.com/topic-234847592_55006688
+https://vk.com/topic-234847592_55006681
+https://vk.com/topic-234847592_55006670
+https://vk.com/topic-234847592_55006661
+https://vk.com/topic-234847592_55006656
+https://vk.com/topic-234847592_55006648
+https://vk.com/topic-234847592_55006638
+https://vk.com/topic-234847592_55006630
+https://vk.com/topic-234847592_55006621
+https://vk.com/topic-234847592_55006614
+https://vk.com/topic-234847592_55006605
+https://vk.com/topic-234847592_55006596
+https://vk.com/topic-234847592_55006585
+https://vk.com/topic-234847592_55006578
+https://vk.com/topic-234847592_55006565
+https://vk.com/topic-234847592_55006556
+https://vk.com/topic-234847592_55006542
+https://vk.com/topic-234847592_55006526
+https://vk.com/topic-234847592_55006509
+https://vk.com/topic-234847592_55006494
+https://vk.com/topic-234847592_55006473
+https://vk.com/topic-234847592_55006465
+https://vk.com/topic-234847592_55006457
+https://vk.com/topic-234847592_55006450
+https://vk.com/topic-234847592_55006443
+https://vk.com/topic-234847592_55006437
+https://vk.com/topic-234847592_55006406
+https://vk.com/topic-234847592_55006398
+https://vk.com/topic-234847592_55006385
+https://vk.com/topic-234847592_55006370
+https://vk.com/topic-234847592_55006352
+https://vk.com/topic-234847592_55006287
+https://vk.com/topic-234847592_55006278
+https://vk.com/topic-234847592_55006257
+https://vk.com/topic-234847592_55006236
+https://vk.com/topic-234847592_55006221
+https://vk.com/topic-234847592_55006204
+https://vk.com/topic-234847592_55006188
+https://vk.com/topic-234847592_55006178
+https://vk.com/topic-234847592_55006165
+https://vk.com/topic-234847592_55006155
+https://vk.com/topic-234847592_55006145
+https://vk.com/topic-234847592_55006133
+https://vk.com/topic-234847592_55006122
+https://vk.com/topic-234847592_55006060
